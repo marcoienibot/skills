@@ -8,9 +8,5 @@
   "skillOverrides": {
     "init": "off"
   },
-  "deniedMcpServers": [
-    {
-      "serverName": "claude.ai Gmail"
-    }
-  ]
+  "disableClaudeAiConnectors": true
 }
